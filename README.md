@@ -1,11 +1,11 @@
-# CostRail Food Cost Calculator MCP Server (`com.food-cost-calculator/costrail`)
+# Food Cost Calculator MCP Server (`com.food-cost-calculator/costrail`)
 
 Hosted **Streamable HTTP** Model Context Protocol (MCP) server for restaurant recipe food costing, butcher trim yield calculations, and bar pour cost math.
 
 - **Remote MCP Endpoint:** `https://www.food-cost-calculator.com/api/mcp`
 - **Transport:** `streamable-http` (JSON-RPC 2.0 over HTTPS — no local install required)
 - **Registry ID:** `com.food-cost-calculator/costrail` (`v1.0.0`)
-- **Publisher:** CostRail Operations ([support@food-cost-calculator.com](mailto:support@food-cost-calculator.com))
+- **Publisher:** Food Cost Calculator Operations ([support@food-cost-calculator.com](mailto:support@food-cost-calculator.com))
 - **Website & Docs:** [https://www.food-cost-calculator.com/mcp](https://www.food-cost-calculator.com/mcp)
 
 ---
@@ -199,7 +199,7 @@ curl -sS -X POST https://www.food-cost-calculator.com/api/mcp \
 
 ## Publisher, Support & Policies
 
-- **Publisher:** CostRail Operations
+- **Publisher:** Food Cost Calculator Operations
 - **Support:** [support@food-cost-calculator.com](mailto:support@food-cost-calculator.com)
 - **Policies:** [Privacy Policy](https://www.food-cost-calculator.com/privacy) · [Terms of Service](https://www.food-cost-calculator.com/terms) · [Refund Policy](https://www.food-cost-calculator.com/refund)
 - **License:** [MIT](./LICENSE)
