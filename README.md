@@ -1,4 +1,6 @@
 # Food Cost Calculator MCP Server (`com.food-cost-calculator/costrail`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-venkork-costrail-mcp-f7ac465f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-venkork-costrail-mcp-f7ac465f)
+
 
 Hosted **Streamable HTTP** Model Context Protocol (MCP) server for restaurant recipe food costing, butcher trim yield calculations, and bar pour cost math.
 
